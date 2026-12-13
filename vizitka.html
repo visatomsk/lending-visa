@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0a0a">
-  <meta name="description" content="Елена Николаева — оформление виз. Напишите мне в Telegram.">
+  <meta name="theme-color" content="#F4F7FA">
+  <meta name="description" content="Елена Николаева — оформление виз без стресса и риска отказа.">
   <title>Елена Николаева — оформление виз</title>
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #0a0a0a;
-      --muted: #a4a2ad;
-      --text: #f5f2fa;
-      --violet: #b58cff;
-      --pink: #ff8fbd;
-      --line: rgba(255,255,255,.11);
+      color-scheme: light;
+      --bg: #F4F7FA;
+      --muted: #475569;
+      --text: #0F172A;
+      --blue: #229ED9;
+      --line: #E7EDF3;
     }
     * { box-sizing: border-box; }
     html { min-height: 100%; }
@@ -26,34 +25,19 @@
       place-items: center;
       padding: 28px;
       overflow-x: hidden;
-      background:
-        radial-gradient(ellipse at 50% 43%, rgba(117, 67, 171, .16), transparent 38%),
-        radial-gradient(ellipse at 88% 15%, rgba(47, 119, 148, .08), transparent 28%),
-        var(--bg);
+      background: var(--bg);
       color: var(--text);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-    body::before, body::after {
-      content: "";
-      position: fixed;
-      width: 300px;
-      height: 300px;
-      border: 1px solid rgba(181,140,255,.1);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    body::before { top: -195px; right: -115px; box-shadow: 0 0 0 35px rgba(181,140,255,.025), 0 0 0 70px rgba(181,140,255,.018); }
-    body::after { bottom: -230px; left: -130px; width: 380px; height: 380px; box-shadow: 0 0 0 45px rgba(255,143,189,.02); }
     .card {
       position: relative;
       width: min(100%, 680px);
-      padding: clamp(38px, 8vw, 76px) clamp(24px, 8vw, 72px) 36px;
+      padding: clamp(36px, 7vw, 64px) clamp(24px, 8vw, 68px) 34px;
       text-align: center;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.018) 55%, rgba(181,140,255,.035));
-      box-shadow: 0 30px 100px rgba(0,0,0,.48), inset 0 1px rgba(255,255,255,.06);
-      backdrop-filter: blur(16px);
+      border: 1px solid rgba(15,23,42,.035);
+      border-radius: 24px;
+      background: #FFFFFF;
+      box-shadow: 0 22px 60px rgba(15,23,42,.09), 0 3px 10px rgba(15,23,42,.035);
       animation: rise .8s cubic-bezier(.2,.75,.25,1) both;
     }
     .card::before {
@@ -61,20 +45,20 @@
       position: absolute;
       inset: 0 18% auto;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(34,158,217,.2), transparent);
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 9px;
       margin-bottom: 25px;
-      color: #c9c4d2;
+      color: #64748B;
       font-size: 11px;
       font-weight: 650;
       letter-spacing: .2em;
       text-transform: uppercase;
     }
-    .eyebrow::before, .eyebrow::after { content: ""; width: 20px; height: 1px; background: linear-gradient(90deg, transparent, #9470c0); }
+    .eyebrow::before, .eyebrow::after { content: ""; width: 20px; height: 1px; background: linear-gradient(90deg, transparent, #94A3B8); }
     .eyebrow::after { transform: rotate(180deg); }
     h1 {
       margin: 0;
@@ -82,38 +66,46 @@
       line-height: 1.05;
       letter-spacing: -.055em;
       font-weight: 720;
-      background: linear-gradient(105deg, #fff 8%, #e6cfff 45%, #ffb8d1 90%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      filter: drop-shadow(0 0 24px rgba(190,137,255,.28));
+      color: #0F172A;
     }
     .specialty {
-      margin: 19px 0 0;
+      max-width: 470px;
+      margin: 19px auto 0;
       color: var(--muted);
       font-size: clamp(16px, 2.8vw, 19px);
       letter-spacing: .015em;
     }
-    .divider { width: 42px; height: 1px; margin: 35px auto 27px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.48), transparent); }
-    .social-label { margin: 0 0 16px; color: #817e89; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+    .service-description {
+      max-width: 420px;
+      margin: 14px auto 0;
+      color: #64748B;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    .benefits { display: grid; gap: 14px; max-width: 440px; margin: 28px auto 0; padding: 0; text-align: left; list-style: none; }
+    .benefits li { display: flex; align-items: flex-start; gap: 12px; color: #475569; font-size: 14px; line-height: 1.55; }
+    .check { display: grid; flex: 0 0 22px; width: 22px; height: 22px; margin-top: 1px; place-items: center; border-radius: 50%; background: #E7F5FC; color: #1689C2; }
+    .check svg { width: 13px; height: 13px; }
+    .divider { width: 42px; height: 1px; margin: 30px auto 24px; background: linear-gradient(90deg, transparent, #CBD5E1, transparent); }
+    .social-label { margin: 0 0 16px; color: #64748B; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
     .socials { display: flex; justify-content: center; gap: 12px; }
     .social-link {
       display: grid;
       width: 48px;
       height: 48px;
       place-items: center;
-      border: 1px solid rgba(255,255,255,.13);
+      border: 1px solid #E2E8F0;
       border-radius: 15px;
-      background: rgba(255,255,255,.045);
-      color: #ded5ec;
+      background: #F8FAFC;
+      color: #475569;
       transition: transform .25s ease, color .25s ease, border-color .25s ease, background .25s ease, box-shadow .25s ease;
     }
     .social-link:hover, .social-link:focus-visible {
       transform: translateY(-4px);
-      border-color: rgba(181,140,255,.62);
-      background: rgba(151,103,211,.15);
-      color: #fff;
-      box-shadow: 0 9px 25px rgba(143,90,199,.18);
+      border-color: rgba(34,158,217,.55);
+      background: #E7F5FC;
+      color: #087BAE;
+      box-shadow: 0 9px 25px rgba(34,158,217,.14);
       outline: none;
     }
     .social-link svg { width: 21px; height: 21px; }
@@ -127,26 +119,22 @@
       margin-top: 32px;
       padding: 0 28px;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,.3);
-      border-radius: 16px;
-      background: linear-gradient(110deg, #a978e9, #d486c2 55%, #f29db5);
-      color: #1a1022;
+      border: 1px solid rgba(255,255,255,.45);
+      border-radius: 14px;
+      background: #229ED9;
+      color: #FFFFFF;
       font: inherit;
       font-size: 15px;
       font-weight: 720;
       text-decoration: none;
-      box-shadow: 0 8px 30px rgba(183,110,204,.2), inset 0 1px rgba(255,255,255,.4);
-      transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
-      animation: breathe 3.2s ease-in-out 1.1s infinite;
+      box-shadow: 0 8px 22px rgba(34,158,217,.22);
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
     }
-    .cta::before { content: ""; position: absolute; inset: 0; transform: translateX(-120%); background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.36), transparent 70%); transition: transform .7s ease; }
-    .cta:hover, .cta:focus-visible { transform: translateY(-3px); filter: saturate(1.12); box-shadow: 0 14px 38px rgba(183,110,204,.34), inset 0 1px rgba(255,255,255,.5); outline: none; }
-    .cta:hover::before, .cta:focus-visible::before { transform: translateX(120%); }
+    .cta:hover, .cta:focus-visible { transform: translateY(-2px); background: #168BC4; box-shadow: 0 12px 28px rgba(34,158,217,.3); outline: none; }
     .cta svg { width: 18px; height: 18px; transition: transform .25s ease; }
     .cta:hover svg { transform: translateX(3px); }
-    .footer { margin: 30px 0 0; color: #66636e; font-size: 12px; letter-spacing: .02em; }
+    .footer { margin: 27px 0 0; color: #475569; font-size: 14px; font-weight: 550; letter-spacing: .005em; }
     @keyframes rise { from { opacity: 0; transform: translateY(18px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
-    @keyframes breathe { 0%, 100% { box-shadow: 0 8px 30px rgba(183,110,204,.2), inset 0 1px rgba(255,255,255,.4); } 50% { box-shadow: 0 10px 38px rgba(183,110,204,.34), inset 0 1px rgba(255,255,255,.48); } }
     @media (max-width: 480px) {
       body { padding: 18px; }
       .card { border-radius: 23px; padding-top: 52px; padding-bottom: 28px; }
@@ -161,9 +149,15 @@
 </head>
 <body>
   <main class="card">
-    <div class="eyebrow">Ваш надёжный проводник</div>
+    <div class="eyebrow">Ваш надёжный помощник</div>
     <h1>Елена<br>Николаева</h1>
-    <p class="specialty">Оформление виз</p>
+    <p class="specialty">Оформление виз без стресса и риска отказа</p>
+    <p class="service-description">Запись в визовый центр, подготовка документов по актуальным требованиям консульств</p>
+    <ul class="benefits" aria-label="Как я помогаю">
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Честная оценка шансов до оплаты</span></li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Сбор пакета документов за 1–3 дня</span></li>
+      <li><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3.5 8 3 3 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Сопровождение до получения паспорта</span></li>
+    </ul>
     <div class="divider" aria-hidden="true"></div>
     <p class="social-label">Будем на связи</p>
     <nav class="socials" aria-label="Социальные сети">
@@ -175,7 +169,7 @@
       Написать мне
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
-    <p class="footer">Помогу разобраться с оформлением документов</p>
+    <p class="footer">Напиши страну и даты — подскажу по срокам и стоимости</p>
   </main>
 </body>
 </html>
